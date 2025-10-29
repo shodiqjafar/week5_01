@@ -21,14 +21,8 @@ public class segitiga {
         float panajangSisiB = uinput.nextFloat();
 
         System.out.print("masukkan panjang sisi C:");
-        float panajangSisiC = uinput.nextFloat(); 
-
-
-
+        float panajangSisiC = uinput.nextFloat();
         
-
-
-
 
 
         System.out.println("hasil luas dan keliling segitiga ");
